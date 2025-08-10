@@ -1,0 +1,155 @@
+# ===== ARQUIVOS DE CONFIGURAÇÃO E SEGURANÇA =====
+# Variáveis de ambiente e configurações sensíveis
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# Chaves de API e credenciais
+api_keys.txt
+credentials.json
+secrets.json
+
+# ===== PYTHON =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===== TRADING BOT ESPECÍFICO =====
+# Dados de trading e modelos treinados
+src/data/*.h5
+src/data/*.pkl
+src/data/*.tflite
+src/data/*.db
+src/data/*.log
+
+# Logs do sistema
+*.log
+logs/
+trading_bot_with_login.log
+
+# Dados históricos e cache
+historical_data/
+cache/
+temp/
+
+# Backups
+backup/
+*.bak
+
+# ===== MACHINE LEARNING =====
+# Modelos salvos
+models/
+*.h5
+*.pkl
+*.joblib
+*.model
+*.weights
+
+# Dados de treinamento
+data/raw/
+data/processed/
+data/external/
+
+# Checkpoints
+checkpoints/
+*.ckpt
+
+# TensorBoard logs
+tensorboard_logs/
+tb_logs/
+
+# ===== SISTEMA OPERACIONAL =====
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===== IDEs E EDITORES =====
+# Visual Studio Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ===== OUTROS =====
+# Arquivos temporários
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Arquivos de configuração local
+config.local.json
+settings.local.json
