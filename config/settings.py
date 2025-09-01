@@ -10,7 +10,7 @@ load_dotenv()
 try:
     MT5_LOGIN = int(os.getenv('MT5_LOGIN'))  # Valor padrão do TradingBot.py
 except (ValueError, TypeError):
-    MT5_LOGIN = 75270837
+    MT5_LOGIN = 0000000
     
 MT5_PASSWORD = os.getenv('MT5_PASSWORD')  # Valor padrão do TradingBot.py
 MT5_SERVER = os.getenv('MT5_SERVER')  # Valor padrão do TradingBot.py
