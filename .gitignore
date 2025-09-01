@@ -1,155 +1,86 @@
-# ===== ARQUIVOS DE CONFIGURAÇÃO E SEGURANÇA =====
-# Variáveis de ambiente e configurações sensíveis
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+logs/
+models/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Environment variables and sensitive data
 .env
 .env.local
 .env.production
 .env.staging
 *.env
 
-# Chaves de API e credenciais
-api_keys.txt
-credentials.json
-secrets.json
+# Trading Bot specific files
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+trading_bot.db
 
-# ===== PYTHON =====
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# PyInstaller
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-.pytest_cache/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# pyenv
-.python-version
-
-# Environments
-.env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-
-# ===== TRADING BOT ESPECÍFICO =====
-# Dados de trading e modelos treinados
-src/data/*.h5
-src/data/*.pkl
-src/data/*.tflite
-src/data/*.db
-src/data/*.log
-
-# Logs do sistema
-*.log
+# Log files
 logs/
-trading_bot_with_login.log
+*.log
+*.log.*
 
-# Dados históricos e cache
-historical_data/
-cache/
-temp/
-
-# Backups
-backup/
-*.bak
-
-# ===== MACHINE LEARNING =====
-# Modelos salvos
+# Model files (trained ML models)
 models/
-*.h5
 *.pkl
 *.joblib
+*.h5
 *.model
 *.weights
 
-# Dados de treinamento
-data/raw/
-data/processed/
-data/external/
+# Configuration files with sensitive data
+config/local_settings.py
+config/production_settings.py
 
-# Checkpoints
-checkpoints/
-*.ckpt
-
-# TensorBoard logs
-tensorboard_logs/
-tb_logs/
-
-# ===== SISTEMA OPERACIONAL =====
-# Windows
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Linux
-*~
-.directory
-.Trash-*
-
-# ===== IDEs E EDITORES =====
-# Visual Studio Code
+# IDE and editor files
 .vscode/
-
-# PyCharm
 .idea/
-*.iws
-*.iml
-*.ipr
+*.swp
+*.swo
+*~
 
-# ===== OUTROS =====
-# Arquivos temporários
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
 *.tmp
 *.temp
-temp/
-tmp/
+*.bak
+*.backup
 
-# Arquivos de configuração local
-config.local.json
-settings.local.json
+# Data files (if containing sensitive market data)
+data/*.csv
+data/*.json
+data/historical/
+data/cache/
+
+# Test coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# UV lock file (if using uv package manager)
+uv.lock
